@@ -1,7 +1,5 @@
 # CSE 134B HW 6
 
-
-
 ## Build and Preview Instructions
 Node Version: v26.13.1
 
@@ -68,19 +66,19 @@ The gallery.json already includes these tags in each entry. However, a complete 
 
 ### Question 5 — Evaluate an AI Code Review
 
+I gave the AI my Layout.astro. It pointed out that my Footer and NavBar components are well maintainable, but the theme script in the header could be moved to theme.js to "centralize theme management". The following script is in the head tag in order to load the theme before the page first starts rendering.
 
-“What actions have you personally taken on recent projects to increase maintainability of your code?” 
+```
+<script>
+  try {
+  const theme = localStorage.getItem('theme');
+  if (theme === 'light' || theme === 'dark') {
+  document.documentElement.dataset.theme = theme;
+  }
+  } catch { /* no storage: follow the system */ }
+</script>
+```
 
-- Choose a short excerpt from your shared layout, collection template, or Web Component.
-- Use an excerpt you’re comfortable sharing with the AI assistant and including in your submission.
-- Give the assistant the excerpt and use this prompt:
+I would reject the suggestion because the tradeoff - potential page flashing - can be very jarring and potentially harmful if the user is sensitive to flashing colors. Theme management centralization is not a major issue, as the only parts of the code that manage it are in Layout.astro and theme.js.
 
-> Review this code from my portfolio for maintainability. Suppose another developer needs to change or extend it next month. Identify one thing that already makes it easy to maintain and suggest one specific improvement. Explain the benefit, one tradeoff, and how I could verify that the behavior still works. Base your review on the code I shared, and tell me if you need more context.
-
-- [ ] **Take a readable screenshot of the AI’s response and include it in your README.**
-Use more than one screenshot if needed to show the full response. Check that the screenshots contain only material you’re comfortable including in your submission. Then answer:
-
-- What did the AI recommend? Point to the code in your repository that supports or contradicts its reasoning.
-- Would you adopt, revise, or reject the suggestion? Why? What would you test before making the change?
-
-A written evaluation is enough. Your score reflects how well you check the recommendation against your code and explain your decision.
+![A screenshot of the AI feedback. Maintainable: reusable Footer and NavBar. Improvement: put theme initialization in theme.js. Tradeoff: potential screen flash while page loads.](Q5-screenshot.png)
