@@ -1,0 +1,51 @@
+main {
+    /* Large Images - as displayed on individual image pages*/
+    img {
+        max-height: 80vh;
+        margin: auto;
+        display: block;
+    }
+
+    /* Main Gallery */
+    ul {
+        list-style: none;
+        padding: 0;
+        max-height: 180rem;
+        max-width: 80vw;
+
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+
+        gap: 1rem;
+
+        li {
+            background-color: var(--color-4);
+            
+            padding: 1rem;
+            max-width: 23%;
+
+            a {
+                display: block;
+                color: var(--text-1);
+                text-decoration: none;
+
+                h2 {
+                    margin: 0.5rem 0 0.5rem 0;
+                    font-size: 1rem;
+                }
+
+                img {
+                    max-width: 100%;
+                    height: auto;
+                    margin: auto;
+                    display: block;
+                }
+            }
+        }
+
+        li:hover {
+            background-color: var(--color-5);
+        }
+    }
+}

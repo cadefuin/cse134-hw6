@@ -1,0 +1,28 @@
+---
+import Layout from '/src/layouts/Layout.astro';
+import '/src/styles/gallery.css';
+
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('gallery');
+  return entries.map((entry) => ({
+    params: { id: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { src, alt, title, description, tags } = entry.data;
+---
+
+<Layout>
+  <main>
+    <hgroup>
+      <h1>{title}</h1>
+      <p>{description}</p>
+      <a class="button" href="/gallery/">Back to gallery</a>
+    </hgroup>
+    <img src={src} alt={alt} />
+  </main>
+</Layout>

@@ -1,0 +1,20 @@
+---
+import Layout from '/src/layouts/Layout.astro';
+import '/src/styles/itch-games.css';
+---
+
+<Layout>
+	<main>
+        <hgroup>
+            <h1>Game Development</h1>
+            <p>Illustration, Programming, UI/UX, 3D Modeling, Game Design</p>
+        </hgroup>
+        <button id="compact-toggle">Toggle Compact View</button>
+        <itch-games></itch-games>
+        <noscript>Enable JavaScript to view itch.io games</noscript>
+    </main>
+</Layout>
+
+<script>
+  import '../../scripts/itch-games.js';
+</script>

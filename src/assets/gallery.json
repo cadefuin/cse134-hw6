@@ -1,147 +1,147 @@
 {
   "gallery": [
     {
-        "src": "assets/gallery/athenaeum_icons.png",
+        "src": "/src/assets/gallery/athenaeum_icons.png",
         "alt": "A selection of icons such as a deck of cards with an eye on it, open and closed books, a heart and blue jewel, hexagonal icons with skulls and cards in the center, and various status effect icons such as hearts and shields.",
         "title": "Athenaeum Icons",
         "description": "A collection of icons created for Athenaeum, a rogue-like deck building game created under VGDC.",
         "tags": ["VGDC", "Icons"]
     },
     {
-        "src": "assets/gallery/campfire_levels_ui.png",
+        "src": "/src/assets/gallery/campfire_levels_ui.png",
         "alt": "An open book with with a tab labeled 'Levels' and various pictures of levels in polaroid-like frames, labeled with small campfire icons.",
         "title": "Campfire Levels UI",
         "description": "A mockup user interface for Campfire, a game I pitched for VGDC.",
         "tags": ["VGDC", "UI"]
     },
     {
-        "src": "assets/gallery/eoq_social_flyer.png",
+        "src": "/src/assets/gallery/eoq_social_flyer.png",
         "alt": "A flyer depicting VGDC mascots in a cozy room, with UI elements describing the End of Quarter Social event.",
         "title": "End of Quarter Social Flyer",
         "description": "A promotional flyer for the End of Quarter Social event.",
         "tags": ["VGDC", "Graphics"]
     },
     {
-        "src": "assets/gallery/eternal_sugar_cookie_sketch.png",
+        "src": "/src/assets/gallery/eternal_sugar_cookie_sketch.png",
         "alt": "A sketch of the character Eternal Sugar Cookie from Cookie Run Kingdom. She is an angelic figure holding a harp.",
         "title": "Eternal Sugar Cookie Sketch",
         "description": "A sketch of the character Eternal Sugar Cookie from Cookie Run Kingdom.",
         "tags": ["Personal"]
     },
     {
-        "src": "assets/gallery/monster_nai_commission.png",
+        "src": "/src/assets/gallery/monster_nai_commission.png",
         "alt": "A small purple monster sitting in a teacup.",
         "title": "Monster Nai Commission",
         "description": "A commission of Naikonpaku's 'Monster Nai' character.",
         "tags": ["Commission", "Illustration"]
     },
     {
-        "src": "assets/gallery/monster_roadtrip_oc.png",
+        "src": "/src/assets/gallery/monster_roadtrip_oc.png",
         "alt": "A stylized character drawing in a yellow sweater forming his hands in a heart shape.",
         "title": "Monster Roadtrip OC",
         "description": "A character inspired by the art style and a certain character from Monster Roadtrip.",
         "tags": ["Personal"]
     },
     {
-        "src": "assets/gallery/nai_badges_commission.png",
+        "src": "/src/assets/gallery/nai_badges_commission.png",
         "alt": "A set of badges featuring a shield-like crest with an inset gem, surrounded by six horns.",
         "title": "Naikonpaku Badges",
         "description": "A commission for Naikonpaku Twitch subscriber badges.",
         "tags": ["Commission", "Icons"]
     },
     {
-        "src": "assets/gallery/ouromoritv_commission.png",
+        "src": "/src/assets/gallery/ouromoritv_commission.png",
         "alt": "An illustration of a human-bear hybrid character with glowing ribs for their torso.",
         "title": "OuroMoriTV Commission",
         "description": "A commission for OuroMoriTV.",
         "tags": ["Commission", "Illustration"]
     },
     {
-        "src": "assets/gallery/outlaw_bust.png",
+        "src": "/src/assets/gallery/outlaw_bust.png",
         "alt": "An illustration of The Outlaw, a character from Athenaeum. She wears a wide-brimmed hat and a beak-like mask, and she is pointing at the viewer with her hands in a gun shape. A glowing crosshair stems from her pointed fingers.",
         "title": "The Outlaw",
         "description": "An illustration of The Outlaw, a character from Athenaeum.",
         "tags": ["VGDC", "Personal", "Illustration"]
     },
     {
-        "src": "assets/gallery/pengolin_commission.png",
+        "src": "/src/assets/gallery/pengolin_commission.png",
         "alt": "An illustration of a purple pangolin with horns and gold accents, made to resemble Naikonpaku.",
         "title": "Naikonpaku Pangolin 'Pengolin' Commission",
         "description": "A commission for Naikonpaku as a pangolin.",
         "tags": ["Commission", "Illustration"]
     },
     {
-        "src": "assets/gallery/pidgeon_game_banner.png",
+        "src": "/src/assets/gallery/pidgeon_game_banner.png",
         "alt": "An illustration of a pigeon sitting on a wire, with a city in the background.",
         "title": "Pigeon Game Banner",
-        "description": "A game banner featuring a pigeon character.",
+        "description": "A game banner for a 24-hour game jam.",
         "tags": ["VGDC", "Illustration"]
     },
     {
-        "src": "assets/gallery/project_forge_flyer.png",
+        "src": "/src/assets/gallery/project_forge_flyer.png",
         "alt": "A flyer featuring the VGDC bear mascot Cici in a forge-like setting.",
         "title": "Project Forge Flyer",
         "description": "A flyer for the Project Forge Kickoff event.",
         "tags": ["VGDC", "Flyer"]
     },
     {
-        "src": "assets/gallery/TMC_valentines_flyer.png",
+        "src": "/src/assets/gallery/TMC_valentines_flyer.png",
         "alt": "A model of a Minecraft iron golem giving a pig a cup of bubble tea in a natural setting.",
         "title": "Triton Minecraft Valentine's Day Flyer",
         "description": "A flyer for Triton Minecraft's Valentine's Day event.",
         "tags": ["Flyer"]
     },
     {
-        "src": "assets/gallery/tsuki_cupid_commission.png",
+        "src": "/src/assets/gallery/tsuki_cupid_commission.png",
             "alt": "An illustration with a human-fox hybrid hugging a girl in a crocodile hoodie.",
             "title": "Tsuki Commission",
             "description": "A commission for Tsuki @tsukifoxgirl on Twitch.",
             "tags": ["Commission", "Illustration"]
     },
     {
-        "src": "assets/gallery/two_much_height_background.png",
+        "src": "/src/assets/gallery/two_much_height_background.png",
         "alt": "A pixel art illustration with a forest in the foreground, and mountains in the background.",
         "title": "Two Much Height Background",
         "description": "An illustration for the game Two Much Height.",
         "tags": ["VGDC", "Illustration"]
     },
     {
-        "src": "assets/gallery/vancouver_presentation.png",
+        "src": "/src/assets/gallery/vancouver_presentation.png",
         "alt": "A presentation with various images of Vancouver and labels in Japanese.",
-        "title": "Vancouver Presentation",
+        "title": "Vancouver Project",
         "description": "A slide from my Japanese class presentation about Vancouver. Photography by me.",
         "tags": ["Graphics"]
     },
     {
-        "src": "assets/gallery/VGDC_hoodie_advertisement.png",
+        "src": "/src/assets/gallery/VGDC_hoodie_advertisement.png",
         "alt": "An advertisement for zip-up hoodies, showing the front and back of the hoodie and purchase details.",
-        "title": "VGDC Zip-Up Hoodie Advertisement",
+        "title": "VGDC Zip-Up Hoodie Graphic",
         "description": "An advertisement for the VGDC zip-up hoodie.",
         "tags": ["VGDC", "Flyer"]
     },
     {
-        "src": "assets/gallery/VGDC_hoodie.png",
+        "src": "/src/assets/gallery/VGDC_hoodie.png",
         "alt": "Graphic art featuring the four VGDC mascots.",
         "title": "VGDC Zip-Up Hoodie Design",
         "description": "The design featured on the back of the VGDC Zip-Up Hoodie.",
         "tags": ["VGDC", "Illustration"]
     },
     {
-        "src": "assets/gallery/VGDC_mascot_emojis.png",
+        "src": "/src/assets/gallery/VGDC_mascot_emojis.png",
         "alt": "A set of emojis featuring the four VGDC mascots.",
         "title": "VGDC Mascot Emojis",
         "description": "A collection of emojis featuring the four VGDC mascots.",
         "tags": ["VGDC", "Icons"]
     },
     {
-        "src": "assets/gallery/VGDC_merch_advertisement.png",
+        "src": "/src/assets/gallery/VGDC_merch_advertisement.png",
         "alt": "An advertisement showcasing the VGDC T-Shirt, Plushies, and Keychains.",
-        "title": "VGDC Merch Advertisement",
+        "title": "VGDC Merch Graphic",
         "description": "An advertisement for VGDC merchandise.",
         "tags": ["VGDC", "Flyer"]
     },
     {
-        "src": "assets/gallery/VGDC_tshirt.png",
+        "src": "/src/assets/gallery/VGDC_tshirt.png",
         "alt": "Graphic art featuring the four VGDC mascots positioned around the VGDC arcade machine.",
         "title": "VGDC T-Shirt Design",
         "description": "The design featured on the back of the VGDC T-Shirt.",

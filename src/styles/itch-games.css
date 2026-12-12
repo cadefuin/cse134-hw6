@@ -1,0 +1,19 @@
+@import url('gallery.css');
+
+main ul {
+    flex-direction: row;
+
+    li {
+        max-width: 100%;
+        min-width: 0;
+        flex: 0 0 calc((100% - 5rem) / 2);
+
+        img {
+            width: 100%;
+        }
+    }
+}
+
+itch-games[compact] ul li {
+    flex-basis: calc((100% - 3 * 5rem) / 4);
+}
