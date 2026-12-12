@@ -56,33 +56,17 @@ There is a noscript tag in gamedev/index.html that suggests the user to enable J
 
 Progressive Enhancement is where the site is fully functional with basic technology (i.e. HTML), and additional CSS and JS enhances the user experience. Graceful Degradation is where the main application functionality requires things like JS, but alternative options like basic HTML are offered in case that functionality isn't supported.
 
-- How do progressive enhancement and graceful degradation differ?
-- Where does your site illustrate either approach? 
-
-#### D. Performance
-
-“How would you optimize the loading time for this page?”
-- Pick a page on your site.
-- What would you measure first?
-- What change might the result lead you to make, and how would you check whether it helped?
+This site illustrates Graceful Degradation on the Game Development page. If the site has not fetched the games live from the itch.io API, then it shows the user a default selection of two games.
 
 ### Question 4 — Respond to a Changed Requirement
 
-“What would you add/change to your solution if you had more time?”
+> **Scenario C. Visitors Have Trouble Finding the Right Entry.** How would you improve the collection index or navigation? What would you change in the template, data, or browser code to make that happen?
 
-Choose one scenario.
-- Explain both the **design decision** and the **technical approach*.
-- What would change for the visitor or maintainer, and why?
-- Which source files would you change, and what would the code, template, or data do differently?
-- What tradeoff would the change introduce, and how would you test it? A written proposal is enough.
+I would allow the user to filter the images by category (illustraion, graphic, etc) so they can find images that suit the kind of works they are most interested in seeing. This would look like a filter dropdown in the top right, below the header and above the images. By default, all the categories are active. However, the moment the user starts selecting their own categories, it only shows that category. Users can select multiple categories at once to show all images that fit in at least one of the selected categories.
 
-Scenarios
-- **A. The API Is Frequently Unavailable.** How would you keep the page useful and make clear whether any displayed data is current? How would your component decide what to show when a request fails?
-- **B. A Teammate Who Knows Markdown Needs to Add Entries.** How would you make that process easier? Where would you define the required fields, and how would you catch missing information?
-- **C. Visitors Have Trouble Finding the Right Entry.** How would you improve the collection index or navigation? What would you change in the template, data, or browser code to make that happen?
+The gallery.json already includes these tags in each entry. However, a complete list of all the tags used would likely assist to avoid the extra computation of searching through every entry for every tag used. However, this would require more maintenance as the master list would have to be checked for accuracy and constantly updated if new tags were to be added. Thus, there is a tradeoff between the amount of information that needs to be added and maintained, and the user's ability to find what they need easier.
 
 ### Question 5 — Evaluate an AI Code Review
-
 
 
 “What actions have you personally taken on recent projects to increase maintainability of your code?” 
