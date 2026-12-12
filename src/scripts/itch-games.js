@@ -159,8 +159,6 @@ class ItchGames extends HTMLElement {
                 link.append(tagline);
             }
 
-            // image always last
-
             li.append(link);
             return li;
         });
