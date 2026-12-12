@@ -1,13 +1,13 @@
 [
   {
     "title": "Two Much Height",
-    "cover": "/src/assets/gamedev/two-much-height-cover.png",
+    "cover": "/gamedev/two-much-height-cover.png",
     "tagline": "single-player split-screen coop vertical platformer! ( • ̀ω•́ )✧",
     "url": "https://f3nxyz.itch.io/two-much-height"
   },
   {
     "title": "teeny tiny factory",
-    "cover": "/src/assets/gamedev/teeny-tiny-factory-cover.png",
+    "cover": "/gamedev/teeny-tiny-factory-cover.png",
     "tagline": "You're in charge of plushie QA at the teeny tiny factory!",
     "url": "https://f3nxyz.itch.io/teeny-tiny-factory"
   }
