@@ -79,6 +79,7 @@ class ItchGames extends HTMLElement {
     connectedCallback() {
         if (!this.built) {
             this.build();
+            this.games = this.readFallbackGames();
         }
 
         if (!this.hasAttribute('status')) {
@@ -115,7 +116,7 @@ class ItchGames extends HTMLElement {
         this.retryButton.hidden = true;
         this.retryButton.addEventListener('click', () => this.loadGames());
 
-        this.list = document.createElement('ul');
+        this.list = this.querySelector('ul') ?? document.createElement('ul');
 
         this.append(this.list, this.statusMessage, this.retryButton);
         this.built = true;
@@ -143,7 +144,7 @@ class ItchGames extends HTMLElement {
                 img.loading = 'lazy';
                 link.append(img);
             }
-            
+
             // full mode: title, then description
             // compact mode: title only if there's no cover image to show instead
             if (!compact || !game.cover) {
@@ -242,11 +243,24 @@ class ItchGames extends HTMLElement {
             );
         } catch (error) {
             console.error('Could not load games:', error);
-            this.setAttribute('status', messageForError(error));
+            this.setAttribute(
+                'status',
+                messageForError(error) + (this.games.length ? ' Showing a saved selection instead.' : '')
+            );
             this.retryButton.hidden = false;
         } finally {
             this.fetching = false;
             this.setBusy(false);
+        }
+    }
+
+    readFallbackGames() {
+        try {
+            const raw = this.dataset.fallback;
+            return raw ? this.validateGames(JSON.parse(raw)) : [];
+        } catch (error) {
+            console.error('Could not read fallback games:', error);
+            return [];
         }
     }
 
@@ -261,6 +275,10 @@ class ItchGames extends HTMLElement {
 
 customElements.define('itch-games', ItchGames);
 
-document.getElementById('compact-toggle')?.addEventListener('click', () => {
-    document.querySelector('itch-games')?.toggleCompact();
-});
+const toggle = document.getElementById('compact-toggle');
+if (toggle) {
+    toggle.hidden = false;
+    toggle.addEventListener('click', () => {
+        document.querySelector('itch-games')?.toggleCompact();
+    });
+}

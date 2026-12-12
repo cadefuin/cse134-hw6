@@ -5,7 +5,7 @@ const slugify = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
 const gallery = defineCollection({
-  loader: file('src/assets/gallery.json', {
+  loader: file('src/data/gallery.json', {
     // JSON nests the array under "gallery" and has no ids,
     // so unwrap it and generate an id from the title.
     parser: (text) =>

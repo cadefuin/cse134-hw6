@@ -1,6 +1,7 @@
 ---
 import Layout from '/src/layouts/Layout.astro';
 import '/src/styles/itch-games.css';
+import fallbackGames from '/src/data/default-games.json';
 ---
 
 <Layout>
@@ -9,9 +10,21 @@ import '/src/styles/itch-games.css';
             <h1>Game Development</h1>
             <p>Illustration, Programming, UI/UX, 3D Modeling, Game Design</p>
         </hgroup>
-        <button id="compact-toggle">Toggle Compact View</button>
-        <itch-games></itch-games>
-        <noscript>Enable JavaScript to view itch.io games</noscript>
+        <button id="compact-toggle" hidden>Toggle Compact View</button>
+        <itch-games data-fallback={JSON.stringify(fallbackGames)}>
+            <ul>
+                {fallbackGames.map((game) => (
+                    <li class="game">
+                        <a href={game.url} target="_blank" rel="noopener">
+                            {game.cover && <img src={game.cover} alt="" loading="lazy" />}
+                            <h2>{game.title}</h2>
+                            {game.tagline && <p>{game.tagline}</p>}
+                        </a>
+                    </li>
+                ))}
+            </ul>
+        </itch-games>
+        <noscript>Showing a saved selection of games. Enable JavaScript to see them all.</noscript>
     </main>
 </Layout>
 
